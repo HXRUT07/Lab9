@@ -1,7 +1,18 @@
 #include<iostream>
+#include<string>
 using namespace std;
 
-//Write the function printO() here
+void printO(int N,int M){
+	if(N>0 and M>0){
+		for(int countN = 0;countN<N;countN++){
+			for(int countM = 0;countM<M;countM++){
+				cout << "O";
+			}
+			cout << "\n";
+		}
+	}
+	else cout << "Invalid input";
+}
 
 int main(){
 	
